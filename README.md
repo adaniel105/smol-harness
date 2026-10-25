@@ -3,8 +3,7 @@
 
 ![design sketch](docs/image.png)
 
-smol agent harness built atop OpenRouter, with out-of-the-box sandboxing capabilities for subagent management using [`forkd()`](https://github.com/deeplethe/forkd). 
-
+smol agent harness built atop OpenRouter, to benchmark sandboxing capabilities for subagent management.
 
 
 <p align="center"><i>Built using Textual.</i><p align="center">
